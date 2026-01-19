@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand: #4f46e5;
+}
+
+html, body, #__next {
+    height: 100%;
+}
+
+@layer base {
+  body {
+    /* Subtle mesh gradient background */
+    @apply bg-slate-50 text-slate-900 antialiased;
+    background-image: 
+      radial-gradient(at 0% 0%, hsla(231,100%,90%,1) 0, transparent 50%), 
+      radial-gradient(at 100% 100%, hsla(263,100%,90%,1) 0, transparent 50%);
+    background-attachment: fixed;
+  }
+}
